@@ -118,7 +118,9 @@ class DashboardScreen extends StatelessWidget {
             SizedBox(
               width: double.infinity,
               child: ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  context.go('admin/orders');
+                },
                 child: const Text('طلبات الاستعارة'),
               ),
             ),

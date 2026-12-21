@@ -6,6 +6,7 @@ import '../../features/admin/dashboard/dashboard_screen.dart';
 import '../../features/admin/books/books_screen.dart';
 import '../../features/admin/books/add_book_screen.dart';
 import '../../features/admin/books/edit_book_screen.dart';
+import '../../features/admin/orders/orders_screen.dart';
 
 final GoRouter appRouter = GoRouter(
   initialLocation: '/',
@@ -34,6 +35,11 @@ final GoRouter appRouter = GoRouter(
 
         return EditBookScreen(index: index);
       },
+    ),
+
+    GoRoute(
+      path: '/admin/orders',
+      builder: (context, state) => const OrdersScreen(),
     ),
   ],
 );
