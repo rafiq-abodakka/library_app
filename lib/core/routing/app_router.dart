@@ -1,23 +1,39 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+
 import '../../features/auth/screens/login_screen.dart';
 import '../../features/admin/dashboard/dashboard_screen.dart';
 import '../../features/admin/books/books_screen.dart';
 import '../../features/admin/books/add_book_screen.dart';
+import '../../features/admin/books/edit_book_screen.dart';
 
 final GoRouter appRouter = GoRouter(
   initialLocation: '/',
   routes: [
-    GoRoute(path: '/',
-     builder: (context, state) => const LoginScreen()),
+    GoRoute(path: '/', builder: (context, state) => const LoginScreen()),
 
-     GoRoute(path: '/admin',
-     builder: (context, state) => const DashboardScreen()),
+    GoRoute(
+      path: '/admin',
+      builder: (context, state) => const DashboardScreen(),
+    ),
 
-     GoRoute(path: '/admin/books',
-     builder: (context, state) => const BooksScreen()),
+    GoRoute(
+      path: '/admin/books',
+      builder: (context, state) => const BooksScreen(),
+    ),
 
-     GoRoute(path: '/admin/books/add',
-     builder: (context, state) => const AddBookScreen()),
+    GoRoute(
+      path: '/admin/books/add',
+      builder: (context, state) => const AddBookScreen(),
+    ),
+
+    GoRoute(
+      path: '/admin/books/edit/:index',
+      builder: (context, state) {
+        final index = int.parse(state.pathParameters['index']!);
+
+        return EditBookScreen(index: index);
+      },
+    ),
   ],
 );
