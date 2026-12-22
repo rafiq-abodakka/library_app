@@ -6,6 +6,7 @@ List<Map<String, dynamic>> orders = [
     'quantity': 2,
     'status': 'قيد التجهيز',
     'payment': 'غير مدفوع',
+    'date' : DateTime(2026, 12, 20),
   },
   {
     'id': 2,
@@ -14,5 +15,6 @@ List<Map<String, dynamic>> orders = [
     'quantity': 1,
     'status': 'تم الإرسال',
     'payment': 'مدفوع',
+    'date' : DateTime(2026, 12, 21),
   },
 ];
