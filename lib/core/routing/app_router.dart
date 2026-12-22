@@ -9,6 +9,7 @@ import '../../features/admin/books/edit_book_screen.dart';
 import '../../features/admin/orders/orders_screen.dart';
 import '../../features/admin/payments/payments_screen.dart';
 import '../../features/admin/reports/reports_screen.dart';
+import '../../features/admin/notifications/notifications_screen.dart';
 
 final GoRouter appRouter = GoRouter(
   initialLocation: '/',
@@ -52,6 +53,11 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: '/admin/reports',
       builder: (context, state) => const ReportsScreen(),
+    ),
+
+    GoRoute(
+      path: '/admin/notifications',
+      builder: (context, state) => const NotificationsScreen(),
     ),
   ],
 );

@@ -119,7 +119,7 @@ class DashboardScreen extends StatelessWidget {
               width: double.infinity,
               child: ElevatedButton(
                 onPressed: () {
-                  context.go('admin/orders');
+                  context.go('/admin/orders');
                 },
                 child: const Text('طلبات الاستعارة'),
               ),
@@ -146,6 +146,18 @@ class DashboardScreen extends StatelessWidget {
                   context.go('/admin/reports');
                 },
                 child: const Text('التقارير'),
+              ),
+            ),
+
+            const SizedBox(height: 10),
+
+            SizedBox(
+              width: double.infinity,
+              child: ElevatedButton(
+                onPressed: () {
+                  context.push('/admin/notifications');
+                },
+                child: const Text('الإشعارات'),
               ),
             ),
           ],
