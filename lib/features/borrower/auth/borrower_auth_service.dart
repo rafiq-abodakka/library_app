@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 class BorrowerAuthService {
-  static const baseUrl = 'http://127.0.0.1:8000/api'; //PC local network IP
+  static const baseUrl = 'http://127.0.0.1:8000/api'; //later on phone: PC local network IP
   Future<Map<String, dynamic>> login(
     String phone, String password) async {
     late http.Response response;
