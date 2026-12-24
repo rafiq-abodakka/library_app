@@ -90,7 +90,7 @@ class _BookDetailsScreenState extends State<BookDetailsScreen> {
          const SizedBox(height: 16),
          Text('Author: ${data['author'] ?? 'Unknown'}'),
          Text('Category: $categoryName'),
-         Text('Available quanity: ${data['quantity'] ?? 0}'),
+         Text('Available quantity: ${data['quantity'] ?? 0}'),
          Text('Price: ${data['price'] ?? 0}'),
          const SizedBox(height: 16),
          Text(data['description']?.toString() ?? 'No description.'),
