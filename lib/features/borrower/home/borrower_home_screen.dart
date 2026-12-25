@@ -1,5 +1,5 @@
 import 'dart:convert';
-
+import 'package:go_router/go_router.dart';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
@@ -173,6 +173,9 @@ class _BorrowerHomeScreenState extends State<BorrowerHomeScreen> {
             ? category['name']?.toString() ?? ''
             : '';
         return ListTile(
+          onTap: () => context.push(
+            '/borrower/books/${book['id']}',
+          ),
           title: Text(book['title']?.toString() ?? 'Untitled'),
           subtitle: Text('${book['author'] ?? ''} • $categoryName'),
           trailing: Text('${book['quantity'] ?? 0} available'),
