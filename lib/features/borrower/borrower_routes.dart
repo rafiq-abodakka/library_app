@@ -3,11 +3,16 @@ import 'package:go_router/go_router.dart';
 import 'auth/login/login_screen.dart';
 import 'home/borrower_home_screen.dart';
 import 'books/book_details_screen.dart';
+import 'auth/register/register_screen.dart';
 
 final borrowerRoutes = [
   GoRoute(
     path: '/borrower/login',
     builder: (context, state) => const LoginScreen(),
+  ),
+  GoRoute(
+    path: '/borrower/register',
+    builder: (context, state) => const RegisterScreen(),
   ),
   GoRoute(
     path: '/borrower/home',

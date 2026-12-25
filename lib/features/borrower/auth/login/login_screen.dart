@@ -106,6 +106,10 @@ class _LoginScreenState extends State<LoginScreen> {
                       const CircularProgressIndicator() : const Text('Login'),
                   ),
                 ),
+                TextButton(
+                   onPressed: () => context.push('/borrower/register'),
+                   child: const Text('Create an account'),
+                ),
               ],
             ),
           ),
