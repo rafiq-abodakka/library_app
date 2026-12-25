@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:library_app/features/admin/books/books_data.dart';
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({super.key});
@@ -28,11 +29,11 @@ class DashboardScreen extends StatelessWidget {
                       padding: const EdgeInsets.all(20),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
-                        children: const [
+                        children: /*const*/ [
                           Text('عدد الكتب'),
                           SizedBox(height: 10),
                           Text(
-                            '0',
+                            '${books.length}',
                             style: TextStyle(
                               fontSize: 28,
                               fontWeight: FontWeight.bold,
