@@ -29,11 +29,11 @@ class DashboardScreen extends StatelessWidget {
                       padding: const EdgeInsets.all(20),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
-                        children: /*const*/ [
+                        children: const [
                           Text('عدد الكتب'),
                           SizedBox(height: 10),
                           Text(
-                            '${books.length}',
+                            '0',
                             style: TextStyle(
                               fontSize: 28,
                               fontWeight: FontWeight.bold,
